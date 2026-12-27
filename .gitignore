@@ -1,0 +1,6 @@
+outils/t.html
+outils/chk.js
+*.png
+node_modules/
+.env*
+__pycache__/

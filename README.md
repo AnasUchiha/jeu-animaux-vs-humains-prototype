@@ -1,1 +1,30 @@
-# jeu-animaux-vs-humains-prototype
+# Animaux contre Humains (prototype)
+
+Jeu de défense en un seul fichier : des animaux protègent le vieux chêne contre les humains.
+
+**Jouer :** ouvrir `index.html` dans un navigateur. Rien à installer.
+Les textes utilisent des polices Google Fonts (une connexion est nécessaire pour les voir).
+
+## Fichiers
+
+- `index.html` : tout le jeu (dessins, sons, musique, niveaux, 6 langues)
+- `outils/` : scripts de test et de traduction, inutiles pour jouer
+
+## Tester
+
+Il faut Python 3, Node et Playwright avec Chromium. Après chaque changement :
+
+```
+python3 outils/preparer.py              # vérifie la syntaxe et crée la page de test
+node outils/tlv.js day-9 roof-5         # joue des niveaux entiers
+node outils/clip.js 0 4                 # cherche les dessins coupés (parties 0 à 3)
+node outils/fit.js                      # cherche les animaux coupés sur leurs cartes
+node outils/allm.js                     # toutes les musiques et tous les cris
+node outils/tcode2.js                   # codes secrets
+```
+
+Ajouter des traductions, une ligne par texte (`fr|en|es|pt|ru|zh`) :
+
+```
+python3 outils/traductions.py fichier.txt
+```
