@@ -21,6 +21,7 @@ node outils/clip.js 0 4                 # cherche les dessins coupés (parties 0
 node outils/fit.js                      # cherche les animaux coupés sur leurs cartes
 node outils/allm.js                     # toutes les musiques et tous les cris
 node outils/tcode2.js                   # codes secrets
+node outils/ciel.js                     # image des 10 spectacles de vague finale
 ```
 
 Ajouter des traductions, une ligne par texte (`fr|en|es|pt|ru|zh`) :
