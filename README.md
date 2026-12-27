@@ -22,6 +22,7 @@ node outils/fit.js                      # cherche les animaux coupés sur leurs 
 node outils/allm.js                     # toutes les musiques et tous les cris
 node outils/tcode2.js                   # codes secrets
 node outils/ciel.js                     # image des 10 spectacles de vague finale
+node outils/tondeuses.js                # image des tondeuses de chaque monde
 ```
 
 Ajouter des traductions, une ligne par texte (`fr|en|es|pt|ru|zh`) :
