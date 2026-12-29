@@ -25,6 +25,8 @@ node outils/ciel.js                     # image des 10 spectacles de vague final
 node outils/tondeuses.js                # image des tondeuses de chaque monde
 node outils/rallye.js                   # joue les 3 rallyes tout seul
 node outils/zigoto.js                   # dialogues, boutique, clés, camionnette et 2e aventure
+node outils/aventure2.js                # 2e aventure : 6 animaux imposés, équipe rendue
+node outils/fiches.js                   # fiche affichée avant chaque mini-jeu
 ```
 
 Ajouter des traductions, une ligne par texte (`fr|en|es|pt|ru|zh`) :
