@@ -29,6 +29,7 @@ node outils/aventure2.js                # 2e aventure : 6 animaux imposés, équ
 node outils/tirage.js                   # machine à tirage, chouchou doré, inventions folles
 node outils/journal.js                  # journal des mises à jour (ajouter une entrée en haut de JOU à chaque version)
 node outils/archives.js                 # machine à remonter le temps : ouvre les 7 anciennes versions (prototype-*.html, beta-*.html)
+node outils/faille.js                   # mini-jeu Faille temporelle : 3 niveaux, rembobinage, bulles du passé
 node outils/fiches.js                   # fiche affichée avant chaque mini-jeu
 ```
 
