@@ -28,7 +28,7 @@ node outils/zigoto.js                   # dialogues, boutique, clés, camionnett
 node outils/aventure2.js                # 2e aventure : 6 animaux imposés, équipe rendue
 node outils/tirage.js                   # machine à tirage, chouchou doré, inventions folles
 node outils/journal.js                  # journal des mises à jour (ajouter une entrée en haut de JOU à chaque version)
-node outils/archives.js                 # photos des anciennes versions et prototype 1 (prototype-1.html)
+node outils/archives.js                 # machine à remonter le temps : ouvre les 7 anciennes versions (prototype-*.html, beta-*.html)
 node outils/fiches.js                   # fiche affichée avant chaque mini-jeu
 ```
 
