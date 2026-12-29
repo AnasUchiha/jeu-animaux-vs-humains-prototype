@@ -26,6 +26,7 @@ node outils/tondeuses.js                # image des tondeuses de chaque monde
 node outils/rallye.js                   # joue les 3 rallyes tout seul
 node outils/zigoto.js                   # dialogues, boutique, clés, camionnette et 2e aventure
 node outils/aventure2.js                # 2e aventure : 6 animaux imposés, équipe rendue
+node outils/tirage.js                   # machine à tirage, chouchou doré, inventions folles
 node outils/fiches.js                   # fiche affichée avant chaque mini-jeu
 ```
 
