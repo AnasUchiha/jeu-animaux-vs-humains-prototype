@@ -34,6 +34,7 @@ node outils/viande.js                   # viande dorée : chaque animal posé sa
 node outils/pouvoir.js                  # cases de pouvoir : réaction en chaîne, porteurs de viande, mini-jeu
 node outils/minicases.js                # mini-cases de viande : réserve, achat, boutique, modes
 node outils/festin.js                   # festin des animaux, humains brillants, viande au sol
+node outils/superattaques.js            # super-attaques du festin et banquet arc-en-ciel
 node outils/fiches.js                   # fiche affichée avant chaque mini-jeu
 ```
 
