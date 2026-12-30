@@ -33,6 +33,7 @@ node outils/faille.js                   # mini-jeu Faille temporelle : 3 niveaux
 node outils/viande.js                   # viande dorée : chaque animal posé sans puis avec bonus
 node outils/pouvoir.js                  # cases de pouvoir : réaction en chaîne, porteurs de viande, mini-jeu
 node outils/minicases.js                # mini-cases de viande : réserve, achat, boutique, modes
+node outils/festin.js                   # festin des animaux, humains brillants, viande au sol
 node outils/fiches.js                   # fiche affichée avant chaque mini-jeu
 ```
 
