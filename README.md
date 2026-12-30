@@ -32,6 +32,7 @@ node outils/archives.js                 # machine à remonter le temps : ouvre l
 node outils/faille.js                   # mini-jeu Faille temporelle : 3 niveaux, rembobinage, bulles du passé
 node outils/viande.js                   # viande dorée : chaque animal posé sans puis avec bonus
 node outils/pouvoir.js                  # cases de pouvoir : réaction en chaîne, porteurs de viande, mini-jeu
+node outils/minicases.js                # mini-cases de viande : réserve, achat, boutique, modes
 node outils/fiches.js                   # fiche affichée avant chaque mini-jeu
 ```
 
