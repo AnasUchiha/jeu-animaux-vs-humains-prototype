@@ -36,6 +36,7 @@ node outils/minicases.js                # mini-cases de viande : réserve, achat
 node outils/festin.js                   # festin des animaux, humains brillants, viande au sol
 node outils/superattaques.js            # super-attaques du festin et banquet arc-en-ciel
 node outils/fusions.js                  # fusions de super-attaques, viseur, carnet
+node outils/hybrides.js                 # hybrides : chaque animal en base et en partenaire, labo
 node outils/fiches.js                   # fiche affichée avant chaque mini-jeu
 ```
 
