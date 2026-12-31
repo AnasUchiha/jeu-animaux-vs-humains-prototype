@@ -37,6 +37,7 @@ node outils/festin.js                   # festin des animaux, humains brillants,
 node outils/superattaques.js            # super-attaques du festin et banquet arc-en-ciel
 node outils/fusions.js                  # fusions de super-attaques, viseur, carnet
 node outils/hybrides.js                 # hybrides : chaque animal en base et en partenaire, labo
+node outils/evenement.js                # événement du Nouvel An : niveaux, horloge, cadeaux, dates
 node outils/fiches.js                   # fiche affichée avant chaque mini-jeu
 ```
 
