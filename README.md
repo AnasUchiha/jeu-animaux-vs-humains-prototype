@@ -39,6 +39,7 @@ node outils/fusions.js                  # fusions de super-attaques, viseur, car
 node outils/hybrides.js                 # hybrides : chaque animal en base et en partenaire, labo
 node outils/evenement.js                # événement du Nouvel An : niveaux, horloge, cadeaux, dates
 node outils/baron.js                    # Baron Minuit, minuit de chaque monde, étoiles, ciel
+node outils/musique.js                  # musique : niveau selon la foule, montée et arrivée d'une vague géante
 node outils/fiches.js                   # fiche affichée avant chaque mini-jeu
 ```
 
