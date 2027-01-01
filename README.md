@@ -40,6 +40,7 @@ node outils/hybrides.js                 # hybrides : chaque animal en base et en
 node outils/evenement.js                # événement du Nouvel An : niveaux, horloge, cadeaux, dates
 node outils/baron.js                    # Baron Minuit, minuit de chaque monde, étoiles, ciel
 node outils/musique.js                  # musique : niveau selon la foule, montée et arrivée d'une vague géante
+node outils/sauvegarde.js               # sauvegarde relue à l'identique après réouverture
 node outils/fiches.js                   # fiche affichée avant chaque mini-jeu
 ```
 
