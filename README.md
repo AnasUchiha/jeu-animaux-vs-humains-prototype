@@ -42,6 +42,7 @@ node outils/baron.js                    # Baron Minuit, minuit de chaque monde, 
 node outils/musique.js                  # musique : niveau selon la foule, montée et arrivée d'une vague géante
 node outils/sauvegarde.js               # sauvegarde relue à l'identique après réouverture
 node outils/vorkhane.js                 # niveau Fandoms 40 (combat de boss) : attaques, niveau complet au tapis roulant, cas limites
+node outils/supernova.js                # Fandoms 40 : images du prologue à la supernova, puis niveaux complets
 node outils/fiches.js                   # fiche affichée avant chaque mini-jeu
 ```
 
