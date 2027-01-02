@@ -9,6 +9,7 @@ try{for(;t<60*600&&S.state==='play';t++){
  if(t%Math.round(20+skill*70)===0){const cs=[...document.querySelectorAll('#belt .card')];if(cs.length){const i=rnd()*cs.length|0;const B0=S.belt.length;cs[i].click();const r=rnd()*5|0;let k=-1;for(let c=0;c<cols;c++)if(!S.grid[r][c]){k=c;break}if(k>=0){tap(100+k*96+48,10+r*88+44);if(S.belt.length<B0)poses++;else{perdu++;}}}}
  if(rnd()<.01){tap(rnd()*1000,rnd()*460)}
  if(rnd()<.0015){document.querySelectorAll('#shbtn,.shov').forEach(e=>e.click())}
+ if(S.vx&&S.vx.du&&t%Math.round(9+(1-skill)*12)===0)tap(rnd()*1000,rnd()*460);if(S.vx&&S.vx.st&&t%20===0&&rnd()<skill){const s=S.vx.st.find(s=>s.t>.5);if(s){const q=vjPos(s);tap(q[0],q[1])}}
  if(S.vx&&t%25===0&&rnd()<skill){if(S.vx.sh[0])tap(S.vx.sh[0].x,S.vx.sh[0].y);if(S.vx.bh)tap(S.vx.bh.x,S.vx.bh.y)}
  T.update(1/60);if(t%7===0){const a=performance.now();T.render();const d=performance.now()-a;rt+=d;big=Math.max(big,d);if(d>700)an('image lente',[(S.t).toFixed(1),d|0,S.hum.map(h=>h.k+(h.vk?h.vk.st:'')).join(),S.fx.map(f=>f.k).join(),(h=>h&&h.qa?JSON.stringify(h.qa).slice(0,80):'')(S.hum.find(h=>h.k==='asempereur'))].join(' ; '))}if(t%30===0)T.ui&&T.ui();
  const h=S.hum.find(h=>h.k==='asvork');const B=S.hum.filter(h=>h.k==='asvork').length;if(B>1)an('deux boss',B);
@@ -16,4 +17,4 @@ try{for(;t<60*600&&S.state==='play';t++){
  else if(t>60*19&&!(S.vx&&S.vx.end))an('boss disparu',S.t|0);
  for(const o of S.hum){if(!isFinite(o.x)||!isFinite(o.hp))an('NaN '+o.k,S.t|0);if(o===h)continue;const m=seen.get(o);if(!m||Math.abs(m.x-o.x)>3||m.hp!==o.hp||o.eat||o.stun>0)seen.set(o,{x:o.x,hp:o.hp,t:S.t});else if(S.t-m.t>25){an('immobile '+o.k,(o.x|0)+' r'+o.r);m.t=S.t}if(o.hp<=0&&!(o.dzz>S.t)){o.dzn=(o.dzn||0)+1;if(o.dzn===120)an('mort debout '+o.k,S.t|0)}if(o.x>1150)an('trop loin '+o.k,o.x|0)}
  if(S.hum.length>40)an('foule',S.hum.length)}}catch(e){an('EXCEPTION '+e.stack.slice(0,400),S.t|0)}
-return 'adresse '+skill.toFixed(2)+' colonnes '+cols+' → '+(S.t|0)+' s '+S.state+(S.won?' gagné':'')+', posés '+poses+', refus '+perdu+', dessin moy '+(rt/(t/7)).toFixed(1)+' max '+(big|0)+' ms, boss '+(h=>h?(h.hp/h.max*100|0)+'%':'-')(S.hum.find(h=>h.k==='asvork'))+'\n   anomalies '+(JSON.stringify(AN)||'')},sd));await p.close()}}));await b.close()})()
+return 'duels '+(S.vx&&S.vx.nd)+' étoiles '+(S.vx?vjStars():0)+' adresse '+skill.toFixed(2)+' colonnes '+cols+' → '+(S.t|0)+' s '+S.state+(S.won?' gagné':'')+', posés '+poses+', refus '+perdu+', dessin moy '+(rt/(t/7)).toFixed(1)+' max '+(big|0)+' ms, boss '+(h=>h?(h.hp/h.max*100|0)+'%':'-')(S.hum.find(h=>h.k==='asvork'))+'\n   anomalies '+(JSON.stringify(AN)||'')},sd));await p.close()}}));await b.close()})()
