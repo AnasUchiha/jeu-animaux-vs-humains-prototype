@@ -44,6 +44,7 @@ node outils/sauvegarde.js               # sauvegarde relue à l'identique après
 node outils/vorkhane.js                 # niveau Fandoms 40 (combat de boss) : attaques, niveau complet au tapis roulant, cas limites
 node outils/supernova.js                # Fandoms 40 : images du prologue à la supernova, puis niveaux complets
 node outils/couronne.js                 # Fandoms 40 : mort de Vorkhane, tapis plein, victoire, défaite, nouvelle partie
+node outils/hasard40.js 1 4              # Fandoms 40 : parties au hasard avec de vrais appuis, contrôle permanent des anomalies
 node outils/fiches.js                   # fiche affichée avant chaque mini-jeu
 ```
 
