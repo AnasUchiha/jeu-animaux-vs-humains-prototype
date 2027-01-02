@@ -43,6 +43,7 @@ node outils/musique.js                  # musique : niveau selon la foule, mont�
 node outils/sauvegarde.js               # sauvegarde relue à l'identique après réouverture
 node outils/vorkhane.js                 # niveau Fandoms 40 (combat de boss) : attaques, niveau complet au tapis roulant, cas limites
 node outils/supernova.js                # Fandoms 40 : images du prologue à la supernova, puis niveaux complets
+node outils/couronne.js                 # Fandoms 40 : mort de Vorkhane, tapis plein, victoire, défaite, nouvelle partie
 node outils/fiches.js                   # fiche affichée avant chaque mini-jeu
 ```
 
